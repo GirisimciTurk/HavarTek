@@ -86,7 +86,7 @@ const tr = {
   fest: {
     nav: 'Girişimci Fest',
     when: '7–13 Temmuz 2027 · Ankara',
-    pitch: '31 ülkeden yatırımcıyla buluşun, ₺2.000.000 ödül için sahneye çıkın.',
+    pitch: '31 ülkeden yatırımcıyla buluşun, ₺7.000.000 ödül için sahneye çıkın.',
     cta: 'Başvur',
   },
 };
@@ -164,7 +164,7 @@ const en: UiStrings = {
   fest: {
     nav: 'Girişimci Fest',
     when: '7–13 July 2027 · Ankara',
-    pitch: 'Meet investors from 31 countries and pitch for a ₺2,000,000 prize.',
+    pitch: 'Meet investors from 31 countries and pitch for a ₺7,000,000 prize.',
     cta: 'Apply',
   },
 };

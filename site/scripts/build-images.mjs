@@ -4,8 +4,8 @@
  *
  *   npm run images
  *
- * Kaynak: src/assets/havartek-logo.webp (1024×800, şeffaf zemin; üstte mavi
- * drone işareti ve sarı pervane uçları, altta lacivert "GÖKTEK TEK.com" yazısı). Logo açık zemin
+ * Kaynak: src/assets/havartek-logo.webp (1160×746, şeffaf zemin; üstte mavi
+ * drone işareti ve sarı pervane uçları, altta lacivert "GÖKTEK" yazısı, K mavi). Logo açık zemin
  * istediği için simgeler BEYAZ kare üzerine yerleştirilir. Favicon ve PWA
  * simgelerinde küçük ölçekte okunmayan yazı atılır, yalnızca üstteki drone
  * işareti kullanılır; public/logo.png ve og/mark.png tam logodur.
@@ -30,11 +30,11 @@ const TRANSPARENT = { ...WHITE, alpha: 0 };
 const PNG_OPTIONS = { palette: true, quality: 90, effort: 10, compressionLevel: 9 };
 
 /**
- * Drone işaretinin kaynak logodaki yeri, 1024×800 ölçüsüne göre. Pervane
- * uçları iki yana kadar uzandığı için tam genişlik; yazı (Ö'nün noktaları)
- * 433. satırda başlıyor, aradaki boşluk 419–432 (alfa kanalından ölçüldü).
+ * Drone işaretinin kaynak logodaki yeri, 1160×746 ölçüsüne göre. Pervane
+ * uçları iki yana kadar uzandığı için tam genişlik; yazı (mavi K'nın tepesi)
+ * 489. satırda başlıyor, aradaki boşluk 478–488 (alfa kanalından ölçüldü).
  */
-const MARK_REGION = { left: 0, top: 0, width: 1024, height: 419, sourceWidth: 1024 };
+const MARK_REGION = { left: 0, top: 0, width: 1160, height: 478, sourceWidth: 1160 };
 
 /** Kaynak ölçüsü değiştiyse bölgeyi aynı oranla ölçekler. */
 async function markRegion() {
