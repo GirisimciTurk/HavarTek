@@ -7,7 +7,7 @@ import s from "./SiteLogos.module.css";
  * "Daha fazla hizmet, ürün ve iş fırsatları" şeridi: grubun diğer sitelerinin logoları, kendiliğinden kayar.
  * girisimcifest.com ana sayfasındaki şeridin (gFestyeni/src/components/sections/SiteLogos.tsx) aynısı; logolar
  * oradan alındı (public/ekosistem, 240 px yükseklik). Üzerine gelince durur, her logo kendi sitesini yeni sekmede açar.
- * Sitenin kendisi `self` ile listeden çıkarılır; bu sitelerde Girişimci Fest de listede.
+ * Sitenin kendisi `self` ile listeden çıkarılır; bu sitelerde Girişimci Fest de listede. Verimx7 2026-12-05'te kullanıcının isteğiyle eklendi.
  * Listede değişiklik yapılırsa aynı bileşenin kopyaları da güncellenmeli: verimde7x, havartek/site,
  * smart-home, depremtek-market/deprem-market-storefront ve gFestyeni.
  * 2026-12-05 eklendi.
@@ -43,6 +43,8 @@ const SITES: Site[] = [
   { id: "depremtek", name: "depremTek", href: "https://depremtek.com", logo: img("depremtek-market.webp", 800, 240), nameInLogo: true },
   { id: "akillikonut", name: "Akıllı Konut", href: "https://akillikonut.com", logo: img("akilli-konut.webp", 310, 240) },
   { id: "goktek", name: "GökTek", href: "https://goktek.com", logo: img("goktek-logo-2.webp", 373, 240), nameInLogo: true },
+  // Verimx7: kurumsal verimetri. Sitesindeki kum saati logosu (verimde7x/public/logo-mark.png), kırpılıp 240 px; ad logonun içinde
+  { id: "verimx7", name: "Verimx7", href: "https://verimx7.com", logo: img("verimx7.webp", 162, 240), nameInLogo: true },
   { id: "ekyp", name: "EKYP", href: "https://ekyp.tr", logo: img("ekyp-icon.webp", 240, 240) },
   { id: "ortakbazar", name: "OrtakBazar", href: "https://avristan.net", logo: img("ortak-bazar.webp", 370, 240) },
 ];
